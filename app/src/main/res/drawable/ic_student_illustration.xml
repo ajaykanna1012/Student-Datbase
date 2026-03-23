@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="160dp"
+    android:viewportWidth="160"
+    android:viewportHeight="160">
+
+    <!-- Body -->
+    <path
+        android:fillColor="#00BFA5"
+        android:pathData="M80,90 C60,90 44,100 44,118 L116,118 C116,100 100,90 80,90 Z"/>
+
+    <!-- Head -->
+    <path
+        android:fillColor="#E6C9A0"
+        android:pathData="M80,42 C68,42 58,52 58,64 C58,76 68,86 80,86 C92,86 102,76 102,64 C102,52 92,42 80,42 Z"/>
+
+    <!-- Hair -->
+    <path
+        android:fillColor="#2C1810"
+        android:pathData="M58,64 C58,52 68,42 80,42 C92,42 102,52 102,60 C98,56 88,54 80,56 C72,58 62,62 58,64 Z"/>
+
+    <!-- Glasses left lens -->
+    <path
+        android:fillColor="#00BFA5"
+        android:pathData="M64,64 C64,60 67,57 71,57 C75,57 78,60 78,64 C78,68 75,71 71,71 C67,71 64,68 64,64 Z"
+        android:strokeColor="#00BFA5"
+        android:strokeWidth="1.5"/>
+    <!-- Glasses right lens -->
+    <path
+        android:fillColor="#00BFA5"
+        android:pathData="M82,64 C82,60 85,57 89,57 C93,57 96,60 96,64 C96,68 93,71 89,71 C85,71 82,68 82,64 Z"
+        android:strokeColor="#00BFA5"
+        android:strokeWidth="1.5"/>
+    <!-- Glasses bridge -->
+    <path
+        android:fillColor="#00BFA5"
+        android:pathData="M78,64 L82,64"
+        android:strokeColor="#00BFA5"
+        android:strokeWidth="1.5"/>
+
+    <!-- Book -->
+    <path
+        android:fillColor="#1C2128"
+        android:pathData="M52,96 L76,90 L76,118 L52,124 Z"/>
+    <path
+        android:fillColor="#E6EDF3"
+        android:pathData="M76,90 L100,96 L100,124 L76,118 Z"/>
+    <!-- Book spine -->
+    <path
+        android:fillColor="#00BFA5"
+        android:pathData="M75,90 L77,90 L77,118 L75,118 Z"/>
+
+    <!-- Decorative dots -->
+    <path
+        android:fillColor="#00BFA5"
+        android:pathData="M30,40 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0"/>
+    <path
+        android:fillColor="#1A3D39"
+        android:pathData="M130,80 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0"/>
+    <path
+        android:fillColor="#00BFA5"
+        android:pathData="M120,30 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0"/>
+</vector>
